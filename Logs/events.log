@@ -1,0 +1,1026 @@
+09-27-2023 21:24:53 [ERROR] Telegram/Core/Log.LogError[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Log/logger.go:48] -> Could not generate a new account, Error: could not register an account, body: {"challenge":{"session_id":"d3cd2498-a704-4aaa-8f30-2d5b82a154c4-5"},"attempt_id":"0767d4dd-fa27-4d31-b81a-711c8603f466"}
+09-27-2023 21:25:26 [ERROR] Telegram/Core/Log.LogError[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Log/logger.go:48] -> Could not generate a new account, Error: could not register an account, body: {"challenge":{"session_id":"b271b0c9-b4b2-44f3-8d88-56f4f4d04a96-5"},"attempt_id":"2ebcac4c-4c7f-44d4-a8f9-dabaec851434"}
+09-27-2023 21:25:31 [ERROR] Telegram/Core/Log.LogError[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Log/logger.go:48] -> Could not generate a new account, Error: could not register an account, body: {"challenge":{"session_id":"a232aa72-7f47-4117-afbe-0dd16fdf6805-3"},"attempt_id":"da5848a1-8fe9-47d6-a5ab-fbd7d9b30e97"}
+09-27-2023 21:25:37 [INFO] Telegram/Core/Log.LogInfo[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Log/logger.go:53] -> Successfully generated a spotify account, [Nwc3hZM7@gmail.com:Spotium0892.]
+09-27-2023 21:25:42 [INFO] Telegram/Core/Log.LogInfo[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Log/logger.go:53] -> Successfully generated a spotify account, [eXSU5Cof@gmail.com:Spotium8260.]
+09-27-2023 21:25:48 [INFO] Telegram/Core/Log.LogInfo[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Log/logger.go:53] -> Successfully generated a spotify account, [Hbz7TisR@hotmail.com:Spotium6571.]
+09-28-2023 19:41:03 [ERROR] Telegram/Core/Log.LogMessages[...][C:/Users/ethan/Desktop/Spotify Upgrader/Core/Log/logger.go:73] -> Realign likes big black cock
+09-28-2023 19:42:38 [ERROR] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:117] -> Realign likes big black cock
+09-28-2023 20:40:09 [ERROR] main.resetPassword[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:83] -> Could not create reset password, Error: EOF
+09-28-2023 20:41:14 [ERROR] main.resetPassword[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:83] -> Could not create reset password, Error: EOF
+09-28-2023 20:43:01 [ERROR] main.resetPassword[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:83] -> Could not reset password, Error: EOF
+09-28-2023 20:43:21 [ERROR] main.resetPassword[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:83] -> Could not reset password, Error: EOF
+09-28-2023 20:44:24 [ERROR] main.resetPassword[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:83] -> Could not reset password, Error: EOF
+09-28-2023 20:47:21 [ERROR] main.resetPassword[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:83] -> Could not reset password, Error: could not get password reset site, Status Code: 504
+09-28-2023 20:50:31 [ERROR] main.resetPassword[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:83] -> Could not reset password, Error: LOGIN failed.
+09-28-2023 20:51:39 [ERROR] main.resetPassword[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:83] -> Could not reset password, Error: LOGIN failed.
+09-28-2023 20:57:34 [ERROR] main.resetPassword[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:83] -> Could not reset password, Error: LOGIN failed.
+09-28-2023 21:00:10 [ERROR] main.resetPassword[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:83] -> Could not reset password, Error: could not get password reset site, Status Code: 401
+09-28-2023 21:00:51 [ERROR] main.resetPassword[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:83] -> Could not reset password, Error: could not update new password, Status Code: 401
+10-03-2023 13:36:04 [ERROR] main.resetPassword[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:83] -> Could not reset password, Error: LOGIN failed.
+10-03-2023 13:45:11 [INFO] main.generateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:60] -> Successfully generated a spotify account: [3fvza1Zk@gmail.com:Spotium0296.]
+10-03-2023 13:52:52 [INFO] main.generateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:60] -> Successfully generated a spotify account: [OgPd8Tjt@yahoo.com:Spotium0296.]
+10-03-2023 15:29:20 [FATAL] Telegram/Core/Utils.Readlines[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Utils/io.go:46] -> open Output/saved_accounts: The system cannot find the file specified.
+10-04-2023 12:09:38 [INFO] main.generateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:64] -> Successfully generated a spotify account: [B9Xdefgo@outlook.com:Spotium1628.]
+10-04-2023 14:35:16 [INFO] main.generateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:95] -> Successfully generated a spotify account: [WEI7Opr4@gmail.com:Spotium5677.]
+10-04-2023 14:41:26 [ERROR] main.generateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:66] -> Could not get emails, Error: could not get new email, Error: Tồn trên hệ thống không đủ
+10-04-2023 14:41:46 [ERROR] main.generateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:66] -> Could not get emails, Error: could not get new email, Error: Tồn trên hệ thống không đủ
+10-04-2023 14:42:18 [INFO] main.generateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:97] -> Successfully generated a spotify account: [Ngva18AL@gmail.com:vajnokawasq@hotmail.com.]
+10-04-2023 14:44:48 [INFO] main.generateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:97] -> Successfully generated a spotify account: [ezikpebleysc@hotmail.com:Spotium6415.]
+10-04-2023 14:54:35 [INFO] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:73] -> Successfully generated a spotify account: [kadhmmhukue@hotmail.com:Spotium8319.]
+10-04-2023 15:01:14 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/*. 
+10-04-2023 15:01:14 [FATAL] Telegram/Core/Server.StartServer[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:22] -> Server ran into an error while listening, Error: listen tcp :50120: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+10-04-2023 15:01:33 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-04-2023 15:01:38 [INFO] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:73] -> Successfully generated a spotify account: [cepiedoom3@hotmail.com:Spotium2535.]
+10-04-2023 21:15:58 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-04-2023 21:17:41 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-04-2023 21:21:03 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-04-2023 21:22:18 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-04-2023 21:29:42 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-04-2023 21:30:42 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-04-2023 21:30:48 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:87] -> Successfully got users profile.
+10-04-2023 21:37:00 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-04-2023 21:37:15 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:110] -> Successfully got users profile.
+10-04-2023 21:37:57 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-04-2023 21:38:05 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:110] -> Successfully got users profile.
+10-04-2023 21:39:47 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-04-2023 21:39:54 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:110] -> Successfully got users profile.
+10-04-2023 21:40:38 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-04-2023 21:40:46 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:114] -> Successfully got users profile.
+10-04-2023 21:42:16 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-04-2023 21:42:24 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:112] -> Successfully got init CSRF.
+10-04-2023 21:42:26 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:118] -> Successfully got users profile.
+10-04-2023 21:47:25 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-04-2023 21:47:33 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:112] -> Successfully got init CSRF.
+10-04-2023 21:47:35 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:118] -> Successfully got users profile.
+10-04-2023 21:48:26 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-04-2023 21:48:34 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:112] -> Successfully got init CSRF.
+10-04-2023 21:48:35 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:118] -> Successfully got users profile.
+10-04-2023 21:49:25 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-04-2023 21:49:38 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:112] -> Successfully got init CSRF.
+10-04-2023 21:49:40 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:118] -> Successfully got users profile.
+10-04-2023 21:55:08 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-04-2023 21:55:32 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:112] -> Successfully got init CSRF.
+10-04-2023 21:55:34 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:118] -> Successfully got users profile.
+10-04-2023 21:56:09 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-04-2023 21:56:36 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:116] -> Successfully got init CSRF.
+10-04-2023 21:56:38 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:122] -> Successfully got users profile.
+10-05-2023 19:42:11 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 19:43:10 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 19:44:08 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 19:46:53 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 19:47:47 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 19:47:59 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:104] -> Successfully got init CSRF.
+10-05-2023 19:48:01 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:110] -> Successfully got users profile.
+10-05-2023 20:00:10 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:00:25 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: body: {"challenge":{"session_id":"f9c7afa7-2b1d-4615-a762-5889cb13f241-4"},"attempt_id":"ef500654-5b24-4db8-a0af-8929842ddc17"}
+10-05-2023 20:02:38 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:03:06 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: read tcp 10.14.0.2:59502->185.230.245.187:12321: wsarecv: An existing connection was forcibly closed by the remote host.
+10-05-2023 20:04:01 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:04:12 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: body: {"challenge":{"session_id":"d2d06fcd-ebaf-4018-ae93-4c7258349899-3"},"attempt_id":"acdb418c-4d83-479d-a98f-6bd44545e30c"}
+10-05-2023 20:05:19 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:05:34 [ERROR] Telegram/Core/Methods.ResetPassword[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/change_password.go:28] -> Could not reset password, Error: LOGIN failed.
+10-05-2023 20:06:09 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:06:25 [ERROR] Telegram/Core/Methods.ResetPassword[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/change_password.go:28] -> Could not reset password, Error: LOGIN failed.
+10-05-2023 20:08:16 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:08:29 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:08:39 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: body: {"challenge":{"session_id":"3340682a-ffec-40a0-95d6-83676f22d472-4"},"attempt_id":"2317f2d9-bc1e-4955-b6a9-b73116ff5f23"}
+10-05-2023 20:09:09 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:09:13 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: could not get signup page, status code: 403
+10-05-2023 20:09:31 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:09:35 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: could not get signup page, status code: 403
+10-05-2023 20:11:30 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:11:44 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: body: {"challenge":{"session_id":"20120137-b5fc-460d-9a1c-cb1bc0b20378-4"},"attempt_id":"9f23c326-5a15-47dd-b871-40e6515846bb"}
+10-05-2023 20:12:10 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:12:22 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: body: {"challenge":{"session_id":"9db6e3b7-a4ae-4ed5-acd5-8070465ab04a-4"},"attempt_id":"5dd1c053-feee-4986-a224-6ec682ab1a63"}
+10-05-2023 20:12:32 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: body: {"challenge":{"session_id":"aec0a64e-4c29-42e9-8002-b074925c998c-4"},"attempt_id":"512dfa85-2083-4f12-9693-bdb0ad338598"}
+10-05-2023 20:12:41 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:12:50 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: body: {"challenge":{"session_id":"733c0044-8457-486a-98fb-961b045e63e1-4"},"attempt_id":"38000e24-aeef-43da-ae18-92939e938d49"}
+10-05-2023 20:12:50 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: body: {"challenge":{"session_id":"a3933374-5871-4073-9189-12c2fac545eb-4"},"attempt_id":"272e5201-9b52-433d-aba6-01005040bc5b"}
+10-05-2023 20:12:52 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: body: {"challenge":{"session_id":"611e9ba6-5935-4035-a051-a56c46ab6c42-4"},"attempt_id":"c80764b9-51ed-4b76-8318-4cf8f0803142"}
+10-05-2023 20:12:53 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: body: {"challenge":{"session_id":"a8a09b68-7f7b-4ac0-ab7d-c78f320a662c-4"},"attempt_id":"6bee9f06-bd07-479d-88dc-a2be9a5756bc"}
+10-05-2023 20:12:56 [INFO] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:73] -> Successfully generated a spotify account: [netralgelhatf@hotmail.com:Spotium0495.]
+10-05-2023 20:17:55 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:18:00 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: body: {"challenge":{"session_id":"3c1105d5-4e24-44b9-bc87-d87b015563a5-4"},"attempt_id":"34dfd7d5-1a78-4864-851a-6eb348ab3fb5"}
+10-05-2023 20:18:01 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: body: {"challenge":{"session_id":"6b2bcd1f-6157-494c-a7e8-27e2eca90cd6-4"},"attempt_id":"6a85d1bf-94e9-44a6-9321-b6ff7b8aa959"}
+10-05-2023 20:18:02 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: body: {"challenge":{"session_id":"539ac5f2-d9f7-4489-8b7f-e58568e2ba21-4"},"attempt_id":"65e0c78a-6675-4ecf-853d-5e045cef0e4a"}
+10-05-2023 20:18:09 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:18:22 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:105] -> Successfully got init CSRF.
+10-05-2023 20:18:25 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:111] -> Successfully got users profile.
+10-05-2023 20:23:01 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:23:11 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:23:26 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:105] -> Successfully got init CSRF.
+10-05-2023 20:23:28 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:111] -> Successfully got users profile.
+10-05-2023 20:29:54 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:30:03 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:30:25 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:121] -> Successfully got additional cookies.
+10-05-2023 20:30:28 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:127] -> Successfully got init CSRF.
+10-05-2023 20:30:30 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:133] -> Successfully got users profile.
+10-05-2023 20:39:45 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:40:04 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:120] -> Successfully got additional cookies.
+10-05-2023 20:40:06 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:126] -> Successfully got init CSRF.
+10-05-2023 20:40:07 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:132] -> Successfully got users profile.
+10-05-2023 20:42:14 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:42:23 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:123] -> Successfully got additional cookies.
+10-05-2023 20:42:26 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:129] -> Successfully got init CSRF.
+10-05-2023 20:42:28 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:135] -> Successfully got users profile.
+10-05-2023 20:44:04 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:44:08 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:123] -> Successfully got additional cookies.
+10-05-2023 20:44:09 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:129] -> Successfully got init CSRF.
+10-05-2023 20:44:09 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:135] -> Successfully got users profile.
+10-05-2023 20:48:03 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:48:12 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:125] -> Successfully got additional cookies.
+10-05-2023 20:48:14 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:131] -> Successfully got init CSRF.
+10-05-2023 20:48:16 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:137] -> Successfully got users profile.
+10-05-2023 20:48:40 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:48:49 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:125] -> Successfully got additional cookies.
+10-05-2023 20:48:51 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:131] -> Successfully got init CSRF.
+10-05-2023 20:48:53 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:137] -> Successfully got users profile.
+10-05-2023 20:49:54 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:50:02 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:124] -> Successfully got additional cookies.
+10-05-2023 20:50:05 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:130] -> Successfully got init CSRF.
+10-05-2023 20:50:07 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:136] -> Successfully got users profile.
+10-05-2023 20:50:12 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:50:21 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:124] -> Successfully got additional cookies.
+10-05-2023 20:50:23 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:130] -> Successfully got init CSRF.
+10-05-2023 20:50:26 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:136] -> Successfully got users profile.
+10-05-2023 20:51:41 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-05-2023 20:51:48 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:127] -> Successfully got additional cookies.
+10-05-2023 20:51:51 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:133] -> Successfully got init CSRF.
+10-05-2023 20:51:52 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:139] -> Successfully got users profile.
+10-08-2023 21:05:25 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 21:06:22 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 21:06:28 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: body: {"challenge":{"session_id":"6632b261-6bf0-4d74-9b80-4cd08d249435-4"},"attempt_id":"8a53b9c4-d9a1-41c3-94f0-52e25cfce343"}
+10-08-2023 21:06:42 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 21:06:49 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: body: {"challenge":{"session_id":"af49bb59-7bc9-4d5b-ba80-8c91642f77bb-4"},"attempt_id":"179bcc5c-28e1-4e9b-9ff7-e1ca4d8cbc4d"}
+10-08-2023 21:10:15 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 21:10:19 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: body: {"challenge":{"session_id":"6ddd78cc-8be6-4f0f-923c-068b972c8c13-4"},"attempt_id":"6989de46-313e-449c-9aa9-312a44d61104"}
+10-08-2023 21:13:19 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 21:13:25 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate.go:66] -> Could not generate a new account, Error: body: {"challenge":{"session_id":"61619c34-0216-4770-a13c-a9bbf8dac6ca-4"},"attempt_id":"51154fbe-323d-4115-9e4d-0c95978f0ff4"}
+10-08-2023 21:14:55 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 21:15:05 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:124] -> Successfully got additional cookies.
+10-08-2023 21:15:06 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:130] -> Successfully got init CSRF.
+10-08-2023 21:15:07 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:136] -> Successfully got users profile.
+10-08-2023 21:19:08 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 21:19:15 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:124] -> Successfully got additional cookies.
+10-08-2023 21:19:17 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:130] -> Successfully got init CSRF.
+10-08-2023 21:19:19 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:136] -> Successfully got users profile.
+10-08-2023 21:20:52 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 21:20:59 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:124] -> Successfully got additional cookies.
+10-08-2023 21:21:01 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:130] -> Successfully got init CSRF.
+10-08-2023 21:21:02 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:136] -> Successfully got users profile.
+10-08-2023 21:21:23 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 21:21:30 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:125] -> Successfully got additional cookies.
+10-08-2023 21:21:31 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:131] -> Successfully got init CSRF.
+10-08-2023 21:21:33 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:137] -> Successfully got users profile.
+10-08-2023 21:24:24 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 21:24:31 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:125] -> Successfully got additional cookies.
+10-08-2023 21:24:33 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:131] -> Successfully got init CSRF.
+10-08-2023 21:24:35 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:137] -> Successfully got users profile.
+10-08-2023 21:25:05 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 21:25:11 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:126] -> Successfully got additional cookies.
+10-08-2023 21:25:14 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:132] -> Successfully got init CSRF.
+10-08-2023 21:25:15 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:138] -> Successfully got users profile.
+10-08-2023 21:26:24 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 21:26:30 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:126] -> Successfully got additional cookies.
+10-08-2023 21:26:32 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:132] -> Successfully got init CSRF.
+10-08-2023 21:26:33 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:138] -> Successfully got users profile.
+10-08-2023 21:29:40 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 21:29:46 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:124] -> Successfully got additional cookies.
+10-08-2023 21:29:48 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:130] -> Successfully got init CSRF.
+10-08-2023 21:29:49 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:136] -> Successfully got users profile.
+10-08-2023 21:32:27 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 21:32:33 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:122] -> Successfully got additional cookies.
+10-08-2023 21:32:35 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:128] -> Successfully got init CSRF.
+10-08-2023 21:32:37 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:134] -> Successfully got users profile.
+10-08-2023 21:32:37 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:140] -> Successfully changed users region.
+10-08-2023 21:33:04 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 21:33:11 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:122] -> Successfully got additional cookies.
+10-08-2023 21:33:13 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:128] -> Successfully got init CSRF.
+10-08-2023 21:33:15 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:134] -> Successfully got users profile.
+10-08-2023 21:33:15 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:140] -> Successfully changed users region.
+10-08-2023 21:33:32 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 21:33:38 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:121] -> Successfully got additional cookies.
+10-08-2023 21:33:40 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:127] -> Successfully got init CSRF.
+10-08-2023 21:33:41 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:133] -> Successfully got users profile.
+10-08-2023 21:33:41 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:139] -> Successfully changed users region.
+10-08-2023 21:33:43 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:145] -> Successfully Got Address ID
+10-08-2023 21:33:44 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:151] -> Successfully verified address
+10-08-2023 21:33:46 [INFO] Telegram/Core/Wrapper.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Wrapper/user.go:157] -> Successfully joined plan.
+10-08-2023 22:39:23 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 22:39:48 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 22:40:00 [INFO] Telegram/Core/PlanManager.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/PlanManager/user.go:122] -> Successfully got additional cookies.
+10-08-2023 22:40:02 [INFO] Telegram/Core/PlanManager.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/PlanManager/user.go:128] -> Successfully got init CSRF.
+10-08-2023 22:40:03 [INFO] Telegram/Core/PlanManager.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/PlanManager/user.go:134] -> Successfully got users profile.
+10-08-2023 22:40:03 [INFO] Telegram/Core/PlanManager.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/PlanManager/user.go:140] -> Successfully changed users region.
+10-08-2023 22:40:05 [INFO] Telegram/Core/PlanManager.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/PlanManager/user.go:146] -> Successfully Got Address ID
+10-08-2023 22:40:06 [INFO] Telegram/Core/PlanManager.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/PlanManager/user.go:152] -> Successfully verified address
+10-08-2023 23:03:47 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 23:04:16 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 23:04:35 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 23:08:56 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 23:09:31 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 23:09:37 [INFO] Telegram/Core/PlanManager.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/PlanManager/user.go:122] -> Successfully got Additional Cookies.
+10-08-2023 23:09:38 [INFO] Telegram/Core/PlanManager.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/PlanManager/user.go:128] -> Successfully got Region CSRF.
+10-08-2023 23:09:48 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 23:10:16 [INFO] Telegram/Core/PlanManager.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/PlanManager/user.go:122] -> Successfully got Additional Cookies.
+10-08-2023 23:10:20 [INFO] Telegram/Core/PlanManager.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/PlanManager/user.go:128] -> Successfully got Region CSRF.
+10-08-2023 23:10:23 [INFO] Telegram/Core/PlanManager.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/PlanManager/user.go:134] -> Successfully got Users Profile Information.
+10-08-2023 23:10:23 [INFO] Telegram/Core/PlanManager.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/PlanManager/user.go:140] -> Successfully Changed User's Region.
+10-08-2023 23:10:27 [INFO] Telegram/Core/PlanManager.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/PlanManager/user.go:146] -> Successfully Got Address ID
+10-08-2023 23:10:30 [INFO] Telegram/Core/PlanManager.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/PlanManager/user.go:152] -> Successfully Verified Address
+10-08-2023 23:19:26 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-08-2023 23:19:44 [INFO] Telegram/Core/PlanManager.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/PlanManager/user.go:122] -> Successfully got Additional Cookies.
+10-08-2023 23:19:46 [INFO] Telegram/Core/PlanManager.(*Instance).AddUserToPlan[C:/Users/ethan/Desktop/Spotify Upgrader/Core/PlanManager/user.go:128] -> Successfully got Region CSRF.
+10-08-2023 23:50:09 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:09:25 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:10:14 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:10:35 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:11:15 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:11:32 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:11:41 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:11:51 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:12:05 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:16:21 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:17:53 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:18:20 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:18:24 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:18:53 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:19:29 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:19:44 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:19:51 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:19:55 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:20:11 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:20:22 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 00:21:06 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 12:20:49 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 12:20:51 [ERROR] Could not GET [%v]. Error: %v -> https://localhost:50120/CheckStock%!(EXTRA *url.Error=Get "https://localhost:50120/CheckStock": dial tcp [::1]:50120: connectex: No connection could be made because the target machine actively refused it.)
+10-09-2023 12:20:54 [ERROR] Could not GET [%v]. Error: %v -> https://localhost:50120/UpgradeAccount%!(EXTRA *url.Error=Get "https://localhost:50120/UpgradeAccount": dial tcp [::1]:50120: connectex: No connection could be made because the target machine actively refused it.)
+10-09-2023 12:20:56 [ERROR] Could not GET [%v]. Error: %v -> https://localhost:50120/KickFromPlan%!(EXTRA *url.Error=Get "https://localhost:50120/KickFromPlan": dial tcp [::1]:50120: connectex: No connection could be made because the target machine actively refused it.)
+10-09-2023 12:20:58 [ERROR] Could not GET [%v]. Error: %v -> https://localhost:50120/GenerateAccounts%!(EXTRA *url.Error=Get "https://localhost:50120/GenerateAccounts": dial tcp [::1]:50120: connectex: No connection could be made because the target machine actively refused it.)
+10-09-2023 12:20:59 [INFO] Telegram/Core/Generator.(*Instance).Register[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Generator/methods.go:260] -> Encountered Challenge, Attempting to Solve.
+10-09-2023 12:21:01 [ERROR] Could not GET [%v]. Error: %v -> https://localhost:50120/ResetPassword%!(EXTRA *url.Error=Get "https://localhost:50120/ResetPassword": dial tcp [::1]:50120: connectex: No connection could be made because the target machine actively refused it.)
+10-09-2023 12:21:03 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate_accounts.go:66] -> Could not generate a new account, Error: could not get task result, Error: reload or anchor data not correct,make sure there are no missing characters and use base64encode
+10-09-2023 12:22:04 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:45] -> Successfully Binded: https://localhost:50120/CheckStock
+10-09-2023 12:22:06 [ERROR] Could not GET [%v]. Error: %v -> https://localhost:50120/CheckStock%!(EXTRA *url.Error=Get "https://localhost:50120/CheckStock": dial tcp [::1]:50120: connectex: No connection could be made because the target machine actively refused it.)
+10-09-2023 12:22:06 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:45] -> Successfully Binded: https://localhost:50120/UpgradeAccount
+10-09-2023 12:22:16 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:13] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 12:22:26 [INFO] Telegram/Core/Generator.(*Instance).Register[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Generator/methods.go:260] -> Encountered Challenge, Attempting to Solve.
+10-09-2023 12:22:29 [ERROR] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate_accounts.go:66] -> Could not generate a new account, Error: could not get task result, Error: reload or anchor data not correct,make sure there are no missing characters and use base64encode
+10-09-2023 12:22:49 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:13] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 12:22:59 [INFO] Telegram/Core/Generator.(*Instance).Register[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Generator/methods.go:260] -> Encountered Challenge, Attempting to Solve.
+10-09-2023 12:24:12 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:13] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 12:24:22 [INFO] Telegram/Core/Generator.(*Instance).Register[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Generator/methods.go:260] -> Encountered Challenge, Attempting to Solve.
+10-09-2023 12:24:34 [INFO] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate_accounts.go:73] -> Successfully generated a spotify account: [pyznarjoythin@hotmail.com:Spotium7428.]
+10-09-2023 12:25:54 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:13] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 12:26:05 [INFO] Telegram/Core/Generator.(*Instance).Register[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Generator/methods.go:260] -> Encountered Challenge, Attempting to Solve.
+10-09-2023 12:26:16 [INFO] Telegram/Core/Methods.GenerateAccount[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Methods/generate_accounts.go:73] -> Successfully generated a spotify account: [MoHYx1gh@outlook.com:Spotium5371.]
+10-09-2023 12:27:39 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 12:27:50 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 12:27:50 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:45] -> Successfully Binded: https://localhost:50120/CheckStock
+10-09-2023 12:27:52 [ERROR] Could not GET [%v]. Error: %v -> https://localhost:50120/CheckStock%!(EXTRA *url.Error=Get "https://localhost:50120/CheckStock": dial tcp [::1]:50120: connectex: No connection could be made because the target machine actively refused it.)
+10-09-2023 12:27:52 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:45] -> Successfully Binded: https://localhost:50120/UpgradeAccount
+10-09-2023 12:27:54 [ERROR] Could not GET [%v]. Error: %v -> https://localhost:50120/UpgradeAccount%!(EXTRA *url.Error=Get "https://localhost:50120/UpgradeAccount": dial tcp [::1]:50120: connectex: No connection could be made because the target machine actively refused it.)
+10-09-2023 12:27:54 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:45] -> Successfully Binded: https://localhost:50120/KickFromPlan
+10-09-2023 12:27:57 [ERROR] Could not GET [%v]. Error: %v -> https://localhost:50120/KickFromPlan%!(EXTRA *url.Error=Get "https://localhost:50120/KickFromPlan": dial tcp [::1]:50120: connectex: No connection could be made because the target machine actively refused it.)
+10-09-2023 12:27:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:45] -> Successfully Binded: https://localhost:50120/GenerateAccounts
+10-09-2023 12:27:59 [ERROR] Could not GET [%v]. Error: %v -> https://localhost:50120/GenerateAccounts%!(EXTRA *url.Error=Get "https://localhost:50120/GenerateAccounts": dial tcp [::1]:50120: connectex: No connection could be made because the target machine actively refused it.)
+10-09-2023 12:27:59 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:45] -> Successfully Binded: https://localhost:50120/ResetPassword
+10-09-2023 12:40:29 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 12:40:29 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:45] -> Successfully Binded: https://localhost:50120/CheckStock
+10-09-2023 12:40:32 [ERROR] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:56] -> Could not GET [https://localhost:50120/CheckStock]. Error: Get "https://localhost:50120/CheckStock": dial tcp [::1]:50120: connectex: No connection could be made because the target machine actively refused it.
+10-09-2023 12:40:32 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:45] -> Successfully Binded: https://localhost:50120/UpgradeAccount
+10-09-2023 12:40:34 [ERROR] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:56] -> Could not GET [https://localhost:50120/UpgradeAccount]. Error: Get "https://localhost:50120/UpgradeAccount": dial tcp [::1]:50120: connectex: No connection could be made because the target machine actively refused it.
+10-09-2023 12:40:34 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:45] -> Successfully Binded: https://localhost:50120/KickFromPlan
+10-09-2023 12:40:36 [ERROR] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:56] -> Could not GET [https://localhost:50120/KickFromPlan]. Error: Get "https://localhost:50120/KickFromPlan": dial tcp [::1]:50120: connectex: No connection could be made because the target machine actively refused it.
+10-09-2023 12:40:36 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:45] -> Successfully Binded: https://localhost:50120/GenerateAccounts
+10-09-2023 12:40:39 [ERROR] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:56] -> Could not GET [https://localhost:50120/GenerateAccounts]. Error: Get "https://localhost:50120/GenerateAccounts": dial tcp [::1]:50120: connectex: No connection could be made because the target machine actively refused it.
+10-09-2023 12:40:39 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:45] -> Successfully Binded: https://localhost:50120/ResetPassword
+10-09-2023 12:44:07 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 12:44:07 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:46] -> Successfully Binded: https://localhost:50120/CheckStock
+10-09-2023 12:44:07 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:46] -> Successfully Binded: https://localhost:50120/UpgradeAccount
+10-09-2023 12:44:07 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:46] -> Successfully Binded: https://localhost:50120/KickFromPlan
+10-09-2023 12:44:07 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:46] -> Successfully Binded: https://localhost:50120/GenerateAccounts
+10-09-2023 12:44:07 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:46] -> Successfully Binded: https://localhost:50120/ResetPassword
+10-09-2023 12:44:07 [ERROR] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:66] -> Could not GET [https://localhost:50120/CheckStock]. Error: Get "https://localhost:50120/CheckStock": http: server gave HTTP response to HTTPS client
+10-09-2023 12:44:07 [ERROR] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:66] -> Could not GET [https://localhost:50120/UpgradeAccount]. Error: Get "https://localhost:50120/UpgradeAccount": http: server gave HTTP response to HTTPS client
+10-09-2023 12:44:07 [ERROR] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:66] -> Could not GET [https://localhost:50120/KickFromPlan]. Error: Get "https://localhost:50120/KickFromPlan": http: server gave HTTP response to HTTPS client
+10-09-2023 12:44:07 [ERROR] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:66] -> Could not GET [https://localhost:50120/GenerateAccounts]. Error: Get "https://localhost:50120/GenerateAccounts": http: server gave HTTP response to HTTPS client
+10-09-2023 12:44:07 [ERROR] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:66] -> Could not GET [https://localhost:50120/ResetPassword]. Error: Get "https://localhost:50120/ResetPassword": http: server gave HTTP response to HTTPS client
+10-09-2023 12:46:17 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 12:46:17 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:47] -> Successfully Binded: https://localhost:50120/CheckStock
+10-09-2023 12:46:17 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:47] -> Successfully Binded: https://localhost:50120/UpgradeAccount
+10-09-2023 12:46:17 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:47] -> Successfully Binded: https://localhost:50120/KickFromPlan
+10-09-2023 12:46:17 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:47] -> Successfully Binded: https://localhost:50120/GenerateAccounts
+10-09-2023 12:46:17 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:47] -> Successfully Binded: https://localhost:50120/ResetPassword
+10-09-2023 12:46:17 [ERROR] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:77] -> Could not GET [https://localhost:50120/CheckStock]. Error: Get "https://localhost:50120/CheckStock": http: server gave HTTP response to HTTPS client
+10-09-2023 12:46:17 [ERROR] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:77] -> Could not GET [https://localhost:50120/UpgradeAccount]. Error: Get "https://localhost:50120/UpgradeAccount": http: server gave HTTP response to HTTPS client
+10-09-2023 12:46:17 [ERROR] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:77] -> Could not GET [https://localhost:50120/KickFromPlan]. Error: Get "https://localhost:50120/KickFromPlan": http: server gave HTTP response to HTTPS client
+10-09-2023 12:46:17 [ERROR] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:77] -> Could not GET [https://localhost:50120/GenerateAccounts]. Error: Get "https://localhost:50120/GenerateAccounts": http: server gave HTTP response to HTTPS client
+10-09-2023 12:46:17 [ERROR] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:77] -> Could not GET [https://localhost:50120/ResetPassword]. Error: Get "https://localhost:50120/ResetPassword": http: server gave HTTP response to HTTPS client
+10-09-2023 12:48:49 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 12:48:49 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:48] -> Successfully Binded: https://localhost:50120/CheckStock
+10-09-2023 12:48:49 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:48] -> Successfully Binded: https://localhost:50120/UpgradeAccount
+10-09-2023 12:48:49 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:48] -> Successfully Binded: https://localhost:50120/KickFromPlan
+10-09-2023 12:48:49 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:48] -> Successfully Binded: https://localhost:50120/GenerateAccounts
+10-09-2023 12:48:49 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:48] -> Successfully Binded: https://localhost:50120/ResetPassword
+10-09-2023 12:48:49 [ERROR] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:87] -> Could not GET [https://localhost:50120/CheckStock]. Error: Get "https://localhost:50120/CheckStock": http: server gave HTTP response to HTTPS client
+10-09-2023 12:48:49 [ERROR] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:87] -> Could not GET [https://localhost:50120/UpgradeAccount]. Error: Get "https://localhost:50120/UpgradeAccount": http: server gave HTTP response to HTTPS client
+10-09-2023 12:48:49 [ERROR] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:87] -> Could not GET [https://localhost:50120/KickFromPlan]. Error: Get "https://localhost:50120/KickFromPlan": http: server gave HTTP response to HTTPS client
+10-09-2023 12:48:49 [ERROR] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:87] -> Could not GET [https://localhost:50120/GenerateAccounts]. Error: Get "https://localhost:50120/GenerateAccounts": http: server gave HTTP response to HTTPS client
+10-09-2023 12:48:49 [ERROR] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:87] -> Could not GET [https://localhost:50120/ResetPassword]. Error: Get "https://localhost:50120/ResetPassword": http: server gave HTTP response to HTTPS client
+10-09-2023 12:49:22 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 12:49:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:48] -> Successfully Binded: http://localhost:50120/CheckStock
+10-09-2023 12:49:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:48] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-09-2023 12:49:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:48] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-09-2023 12:49:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:48] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-09-2023 12:49:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:48] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-09-2023 12:49:22 [INFO] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:92] -> http://localhost:50120/CheckStock is up and running. Time Taken: 1.2465ms.
+10-09-2023 12:49:22 [INFO] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:92] -> http://localhost:50120/UpgradeAccount is up and running. Time Taken: 0s.
+10-09-2023 12:49:22 [INFO] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:92] -> http://localhost:50120/KickFromPlan is up and running. Time Taken: 0s.
+10-09-2023 12:49:22 [INFO] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:92] -> http://localhost:50120/GenerateAccounts is up and running. Time Taken: 0s.
+10-09-2023 12:49:22 [INFO] Telegram/Core/Server.TestBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:92] -> http://localhost:50120/ResetPassword is up and running. Time Taken: 0s.
+10-09-2023 12:50:10 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:14] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-09-2023 12:50:10 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:48] -> Successfully Binded: http://localhost:50120/CheckStock
+10-09-2023 12:50:10 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:48] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-09-2023 12:50:10 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:48] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-09-2023 12:50:10 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:48] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-09-2023 12:50:10 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:48] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 16:25:37 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:17] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 16:25:37 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 16:25:37 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 16:25:37 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 16:25:37 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 16:25:37 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 16:27:45 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:17] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 16:27:45 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 16:27:45 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 16:27:45 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 16:27:45 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 16:27:45 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 16:28:06 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:17] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 16:28:06 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 16:28:06 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 16:28:06 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 16:28:06 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 16:28:06 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 16:28:59 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:17] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 16:28:59 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 16:28:59 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 16:28:59 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 16:28:59 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 16:28:59 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 16:31:28 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:17] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 16:31:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 16:31:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 16:31:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 16:31:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 16:31:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 16:33:12 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:17] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 16:33:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 16:33:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 16:33:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 16:33:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 16:33:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 16:36:55 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:17] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 16:36:55 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 16:36:55 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 16:36:55 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 16:36:55 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 16:36:55 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 16:38:32 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 16:38:32 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 16:38:32 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 16:38:32 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 16:38:32 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 16:38:32 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:09:08 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:09:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:09:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:09:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:09:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:09:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:09:21 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:09:21 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:09:21 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:09:21 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:09:21 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:09:21 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:10:00 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:10:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:10:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:10:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:10:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:10:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:11:00 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:11:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:11:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:11:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:11:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:11:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:11:40 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:11:40 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:11:40 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:11:40 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:11:40 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:11:40 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:11:53 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:11:53 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:11:53 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:11:53 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:11:53 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:11:53 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:12:37 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:12:37 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:12:37 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:12:37 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:12:37 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:12:37 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:13:28 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:13:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:13:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:13:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:13:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:13:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:13:41 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:13:41 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:13:41 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:13:41 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:13:41 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:13:41 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:13:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:13:57 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:13:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:13:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:13:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:13:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:13:57 [ERROR] Telegram/Core/OCR.(*Instance).VerifyCard[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/card_parser.go:21] -> strconv.Atoi: parsing "4395 7302 2739 8507": invalid syntax
+10-10-2023 17:14:20 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:14:20 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:14:20 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:14:20 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:14:20 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:14:20 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:15:01 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:15:01 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:15:01 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:15:01 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:15:01 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:15:01 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:15:01 [ERROR] Telegram/Core/OCR.(*Instance).VerifyCard[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/card_parser.go:21] -> strconv.Atoi: parsing "4395 7302 2739 8507": invalid syntax
+10-10-2023 17:15:54 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:15:54 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:15:54 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:15:54 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:15:54 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:15:54 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:15:54 [ERROR] Telegram/Core/OCR.(*Instance).VerifyCard[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/card_parser.go:22] -> strconv.Atoi: parsing "4395 7302 2739 8507": invalid syntax
+10-10-2023 17:16:56 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:16:56 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:16:56 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:16:56 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:16:56 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:16:56 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:16:56 [ERROR] Telegram/Core/OCR.(*Instance).VerifyCard[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/card_parser.go:21] -> strconv.Atoi: parsing "4395 7302 2739 8507": invalid syntax
+10-10-2023 17:18:22 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:18:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:18:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:18:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:18:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:18:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:18:22 [ERROR] Telegram/Core/OCR.(*Instance).VerifyCard[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/card_parser.go:21] -> strconv.Atoi: parsing "4395 7302 2739 8507": invalid syntax
+10-10-2023 17:18:28 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:18:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:18:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:18:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:18:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:18:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:18:28 [ERROR] Telegram/Core/OCR.(*Instance).VerifyCard[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/card_parser.go:21] -> strconv.Atoi: parsing "4395 7302 2739 8507": invalid syntax
+10-10-2023 17:18:59 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:18:59 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:18:59 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:18:59 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:18:59 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:18:59 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:18:59 [ERROR] Telegram/Core/OCR.(*Instance).VerifyCard[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/card_parser.go:22] -> strconv.Atoi: parsing "4395 7302 2739 8507": invalid syntax
+10-10-2023 17:19:08 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:19:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:19:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:19:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:19:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:19:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:19:08 [ERROR] Telegram/Core/OCR.(*Instance).VerifyCard[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/card_parser.go:22] -> strconv.Atoi: parsing "4395 7302 2739 8507": invalid syntax
+10-10-2023 17:19:11 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:19:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:19:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:19:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:19:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:19:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:19:11 [ERROR] Telegram/Core/OCR.(*Instance).VerifyCard[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/card_parser.go:22] -> strconv.Atoi: parsing "4395 7302 2739 8507": invalid syntax
+10-10-2023 17:19:46 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:19:46 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:19:46 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:19:46 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:19:46 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:19:46 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:19:46 [ERROR] Telegram/Core/OCR.(*Instance).VerifyCard[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/card_parser.go:21] -> strconv.Atoi: parsing "4395 7302 2739 8507": invalid syntax
+10-10-2023 17:20:04 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 17:20:04 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 17:20:04 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 17:20:04 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 17:20:04 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 17:20:04 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 17:20:04 [ERROR] Telegram/Core/OCR.(*Instance).VerifyCard[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/card_parser.go:21] -> strconv.Atoi: parsing "4395 7302 2739 8507": invalid syntax
+10-10-2023 18:29:08 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:29:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:29:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:29:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:29:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:29:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:29:08 [ERROR] Telegram/Core/OCR.(*Instance).VerifyCard[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/card_parser.go:21] -> strconv.Atoi: parsing "4395 7302 2739 8507": invalid syntax
+10-10-2023 18:29:36 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:29:36 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:29:36 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:29:36 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:29:36 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:29:36 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:29:54 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:29:54 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:29:54 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:29:54 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:29:54 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:29:54 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:30:11 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:30:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:30:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:30:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:30:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:30:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:30:11 [ERROR] Telegram/Core/OCR.(*Instance).VerifyCard[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/card_parser.go:21] -> strconv.Atoi: parsing "4395 7302 2739 8507": invalid syntax
+10-10-2023 18:30:23 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:30:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:30:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:30:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:30:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:30:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:30:23 [ERROR] Telegram/Core/OCR.(*Instance).VerifyCard[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/card_parser.go:21] -> strconv.Atoi: parsing "4395 7302 2739 8507": invalid syntax
+10-10-2023 18:30:29 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:30:29 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:30:29 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:30:29 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:30:29 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:30:29 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:30:29 [ERROR] Telegram/Core/OCR.(*Instance).VerifyCard[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/card_parser.go:21] -> strconv.Atoi: parsing "4395 7302 2739 8507": invalid syntax
+10-10-2023 18:30:41 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:30:41 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:30:41 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:30:41 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:30:41 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:30:41 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:30:41 [ERROR] Telegram/Core/OCR.(*Instance).VerifyCard[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/card_parser.go:21] -> strconv.Atoi: parsing "4395 7302 2739 8507": invalid syntax
+10-10-2023 18:31:14 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:31:14 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:31:14 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:31:14 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:31:14 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:31:14 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:31:22 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:31:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:31:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:31:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:31:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:31:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:31:29 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:31:29 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:31:29 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:31:29 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:31:29 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:31:29 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:31:36 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:31:36 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:31:36 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:31:36 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:31:36 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:31:36 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:31:47 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:31:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:31:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:31:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:31:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:31:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:32:24 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:32:24 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:32:24 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:32:24 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:32:24 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:32:24 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:33:58 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:33:58 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:33:58 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:33:58 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:33:58 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:33:58 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:34:06 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:34:06 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:34:06 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:34:06 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:34:06 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:34:06 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:34:09 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:34:09 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:34:09 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:34:09 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:34:09 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:34:09 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:34:20 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:34:20 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:16] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:34:20 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:34:20 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:34:20 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:34:20 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:34:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:34:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:34:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:34:57 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:34:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:34:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:35:14 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:35:14 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:35:14 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:35:14 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:35:14 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:35:14 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:35:23 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:35:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:35:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:35:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:35:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:35:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:35:47 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:35:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:35:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:35:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:35:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:35:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:36:36 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:36:36 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:36:36 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:36:36 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:36:36 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:36:36 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:36:39 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:36:39 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:36:39 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:36:39 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:36:39 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:36:39 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:37:05 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:37:05 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:37:05 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:37:05 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:37:05 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:37:05 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:37:13 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:37:13 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:37:13 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:37:13 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:37:13 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:37:13 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:38:02 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:38:02 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:38:02 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:38:02 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:38:02 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:38:02 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:38:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:38:12 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:38:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:38:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:38:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:38:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:38:42 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:38:42 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:38:42 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:38:42 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:38:42 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:38:42 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:38:44 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:38:44 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:38:44 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:38:44 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:38:44 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:38:44 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:38:47 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:38:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:38:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:38:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:38:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:38:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:38:49 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:38:49 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:38:49 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:38:49 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:38:49 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:38:49 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:39:22 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:39:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:39:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:39:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:39:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:39:22 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:40:20 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:40:20 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:40:20 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:40:20 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:40:20 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:40:20 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:41:29 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:41:29 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:41:29 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:41:29 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:41:29 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:41:29 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:41:31 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:41:31 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:41:31 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:41:31 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:41:31 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:41:31 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:42:31 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:42:31 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:42:31 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:42:31 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:42:31 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:42:31 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:42:33 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:42:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:42:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:42:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:42:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:42:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:43:18 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:43:18 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:43:18 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:43:18 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:43:18 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:43:18 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:43:19 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:43:19 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:43:19 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:43:19 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:43:19 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:43:19 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:43:21 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:43:21 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:43:21 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:43:21 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:43:21 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:43:21 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:43:23 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:43:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:43:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:43:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:43:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:43:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:43:25 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:43:25 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:43:25 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:43:25 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:43:25 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:43:25 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:44:08 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:44:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:44:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:44:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:44:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:44:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:44:12 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:44:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:44:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:44:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:44:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:44:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:45:33 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:45:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:45:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:45:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:45:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:45:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:45:39 [ERROR] Telegram/Core/OCR.(*Instance).ConvertImageToAscii[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/wrapper.go:74] -> EOF
+10-10-2023 18:46:59 [FATAL] Telegram/Core/Types.LoadJson[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Types/config.go:31] -> invalid character '\r' in string literal
+10-10-2023 18:47:08 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:47:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:47:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:47:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:47:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:47:08 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:47:08 [ERROR] Telegram/Core/OCR.(*Instance).ConvertImageToAscii[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/wrapper.go:74] -> EOF
+10-10-2023 18:47:44 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:47:44 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:47:44 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:47:44 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:47:44 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:47:44 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:47:48 [ERROR] Telegram/Core/OCR.(*Instance).ConvertImageToAscii[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/wrapper.go:74] -> EOF
+10-10-2023 18:49:54 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:49:54 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:49:54 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:49:54 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:49:54 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:49:54 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:52:46 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:52:46 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:52:46 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:52:46 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:52:46 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:52:46 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:52:57 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:52:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:52:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:52:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:52:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:52:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:53:12 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:53:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:53:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:53:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:53:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:53:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:53:33 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:53:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:53:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:53:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:53:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:53:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:53:58 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:53:58 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:53:58 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:53:58 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:53:58 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:53:58 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:54:51 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:54:51 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:54:51 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:54:51 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:54:51 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:54:51 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:55:11 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:55:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:55:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:55:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:55:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:55:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:55:14 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:55:14 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:55:14 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:55:14 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:55:14 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:55:14 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:55:28 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:55:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:55:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:55:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:55:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:55:28 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:55:28 [ERROR] Telegram/Core/OCR.(*Instance).ConvertImageToAscii[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/wrapper.go:74] -> EOF
+10-10-2023 18:55:33 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:55:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:55:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:55:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:55:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:55:33 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:55:34 [ERROR] Telegram/Core/OCR.(*Instance).ConvertImageToAscii[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/wrapper.go:74] -> EOF
+10-10-2023 18:55:37 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:55:37 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:55:37 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:55:37 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:55:37 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:55:37 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:55:40 [ERROR] Telegram/Core/OCR.(*Instance).ConvertImageToAscii[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/wrapper.go:74] -> EOF
+10-10-2023 18:57:50 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:57:50 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:57:50 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:57:50 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:57:50 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:57:50 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:58:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:58:12 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:58:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:58:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:58:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:58:12 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:58:43 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:58:43 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:58:43 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:58:43 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:58:43 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:58:43 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 18:58:52 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 18:58:52 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 18:58:52 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 18:58:52 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 18:58:52 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 18:58:52 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 19:01:00 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 19:01:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 19:01:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 19:01:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 19:01:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 19:01:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 19:01:23 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 19:01:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 19:01:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 19:01:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 19:01:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 19:01:23 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 19:03:52 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 19:03:52 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 19:03:52 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 19:03:52 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 19:03:52 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 19:03:52 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 19:03:55 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 19:03:55 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 19:03:55 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 19:03:55 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 19:03:55 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 19:03:55 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 19:03:57 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 19:03:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 19:03:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 19:03:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 19:03:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 19:03:57 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 19:08:27 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 19:08:27 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 19:08:27 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 19:08:27 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 19:08:27 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 19:08:27 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 19:08:27 [ERROR] Telegram/Core/OCR.(*Instance).ConvertImageToAscii[C:/Users/ethan/Desktop/Spotify Upgrader/Core/OCR/wrapper.go:74] -> EOF
+10-10-2023 19:11:44 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 19:11:44 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 19:11:44 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 19:11:44 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 19:11:44 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 19:11:44 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 19:12:11 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 19:12:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 19:12:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 19:12:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 19:12:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 19:12:11 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 19:12:32 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:15] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 19:12:32 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 19:12:32 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 19:12:32 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 19:12:32 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 19:12:32 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 19:12:47 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:16] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 19:12:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 19:12:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 19:12:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 19:12:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 19:12:47 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 19:15:18 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:16] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 19:15:18 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 19:15:18 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 19:15:18 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 19:15:18 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 19:15:18 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 19:15:59 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:16] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 19:15:59 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 19:15:59 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 19:15:59 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 19:15:59 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 19:15:59 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 19:17:00 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:16] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 19:17:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 19:17:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 19:17:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 19:17:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 19:17:00 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 19:17:30 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:16] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 19:17:30 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 19:17:30 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 19:17:30 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 19:17:30 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 19:17:30 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 19:19:01 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:16] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 19:19:01 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 19:19:01 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 19:19:01 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 19:19:01 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 19:19:01 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 19:19:43 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:16] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 19:19:43 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 19:19:43 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 19:19:43 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 19:19:43 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 19:19:43 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword
+10-10-2023 19:21:18 [INFO] main.main[C:/Users/ethan/Desktop/Spotify Upgrader/main.go:16] -> Server successfully started on port 50120. Accessible via http://localhost:50120/. 
+10-10-2023 19:21:18 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/CheckStock
+10-10-2023 19:21:18 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/UpgradeAccount
+10-10-2023 19:21:18 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/KickFromPlan
+10-10-2023 19:21:18 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/GenerateAccounts
+10-10-2023 19:21:18 [INFO] Telegram/Core/Server.SetBinds[C:/Users/ethan/Desktop/Spotify Upgrader/Core/Server/client.go:50] -> Successfully Binded: http://localhost:50120/ResetPassword

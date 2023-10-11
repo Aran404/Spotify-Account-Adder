@@ -1,0 +1,42 @@
+{
+   "generator": {
+      "use_alternate_proxy_on_captcha": "9119si2d:al4p4v3gujw6dg1w@proxy.snowproxies.digital:8000",
+      "custom_password": "Spotium",
+      "password_suffix": "%d%d%d%d",
+      "display_name": "Spotium",
+      "display_name_suffix": "",
+      "use_hotmailbox": false,
+      "retry_fails": false
+   },
+   "captcha": {
+      "max_retries": 60,
+      "api_key": "CAP-570D3268DBDC2A572A371B3006175FBD"
+   },
+   "password_reset": {
+      "max_retries": 120,
+      "custom_password": "Spotium",
+      "password_suffix": "%d%d%d%d"
+   },
+   "hotmailbox": {
+      "api_key": "2270a5586ff2457194f76c2996f53568",
+      "domain": "hotmail"
+   },
+   "adder": {
+      "verbose_logs": true,
+      "month_product_id": "",
+      "year_product_id": ""
+   },
+   "sellix": {
+      "authorization": "",
+      "webhook_secret": "",
+      "x-merchant": ""
+   },
+   "general": {
+      "test_binds": false
+   },
+   "ocr": {
+      "apiKey": "",
+      "retries_on_get_ocr": 25,
+      "retries_on_get_valid_ocr_output": 20
+   }
+}
